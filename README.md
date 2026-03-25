@@ -257,6 +257,7 @@ Consider using privacy-centric alternatives to native Apple apps, such as:
 - iCloud Private Relay (VPN) -> [MullvadVPN](https://mullvad.net/en) / [IVPN](https://www.ivpn.net) / [Proton VPN](https://protonvpn.com)
 - Apple Mail -> [Proton Mail](https://proton.me/mail)
 - Apple Notes -> [Standard Notes](https://standardnotes.com)
+- Apple Journal → [DailyVox](https://getdailyvox.com) — Voice diary with 100% on-device AI. No data collection, no accounts. ([App Store](https://apps.apple.com/app/id6760454642))
 - iCloud Photos -> [ente](https://ente.io) ([ente vs Apple Photos](https://ente.io/compare/ente-vs-apple-photos))
 
 Each alternative is selected for its strong focus on user privacy and security features.
